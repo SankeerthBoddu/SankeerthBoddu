@@ -22,16 +22,17 @@ Also running a homelab with more open source projects than uptime, and a Home As
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=google-cloud&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E44AD?style=flat&logo=google&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
 
 ## 📜 Proof I Can Pass Exams
 
-`Azure AI Engineer` · `AWS Solutions Architect` · `GCP Cloud Engineer` · `CKA` · `Terraform Associate` · `CCSK`
+`Azure AI Engineer` · `AWS Solutions Architect` · `GCP Cloud Engineer` · `Certified Kubernetes Administrator (CKA)` · `Terraform Associate` · `Certificate of Cloud Security Knowledge (CCSK)`
 
 ## 🌐 Find Me
 
